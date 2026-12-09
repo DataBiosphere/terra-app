@@ -1,3 +1,7 @@
+## Archived
+
+As of December 2026, this repo is superseded by the `terra-app` [base image](https://github.com/DataBiosphere/terra-docker/tree/master/terra-app) in `terra-docker` repository.
+
 # Terra Applications
 
 This repo contains tooling for launching custom approved apps in [Terra]([https://app.terra.bio/).
